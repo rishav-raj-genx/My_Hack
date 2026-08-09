@@ -1,7 +1,7 @@
 import 'dart:convert';
 
-import 'package:FindHackathon/Core/Firebase/user_firebase.dart';
-import 'package:FindHackathon/Core/Model/user_model.dart';
+import 'package:My_Hack/Core/Firebase/user_firebase.dart';
+import 'package:My_Hack/Core/Model/user_model.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 

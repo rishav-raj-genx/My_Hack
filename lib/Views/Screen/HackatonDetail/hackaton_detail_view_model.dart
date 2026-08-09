@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:FindHackathon/Core/Base/base_view_model.dart';
+import 'package:My_Hack/Core/Base/base_view_model.dart';
 import 'package:http/http.dart' as http;
 
 /*

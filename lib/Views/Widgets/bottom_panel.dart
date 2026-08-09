@@ -1,7 +1,7 @@
-import 'package:FindHackathon/Core/Constants/App/app_constanst.dart';
-import 'package:FindHackathon/Core/Extension/string_extension.dart';
-import 'package:FindHackathon/Core/Notifier/theme_provider.dart';
-import 'package:FindHackathon/Views/Widgets/setting_button.dart';
+import 'package:My_Hack/Core/Constants/App/app_constanst.dart';
+import 'package:My_Hack/Core/Extension/string_extension.dart';
+import 'package:My_Hack/Core/Notifier/theme_provider.dart';
+import 'package:My_Hack/Views/Widgets/setting_button.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

@@ -1,4 +1,4 @@
-# Hackaton Find
+# My_Hack
 
 ## A social media app to find hackathons, join teams, and chat with them.
  - See current competitions and join them

@@ -1,6 +1,6 @@
-import 'package:FindHackathon/Views/Screen/Participants/participants_view_model.dart';
-import 'package:FindHackathon/Views/Widgets/space_seperator.dart';
-import 'package:FindHackathon/Views/Widgets/star_display.dart';
+import 'package:My_Hack/Views/Screen/Participants/participants_view_model.dart';
+import 'package:My_Hack/Views/Widgets/space_seperator.dart';
+import 'package:My_Hack/Views/Widgets/star_display.dart';
 import 'package:flutter/material.dart';
 
 import '../../../Core/Extension/context_extension.dart';

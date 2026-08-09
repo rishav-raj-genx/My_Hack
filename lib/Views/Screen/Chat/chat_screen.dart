@@ -1,5 +1,5 @@
-import 'package:FindHackathon/Core/Service/Network/Conversation.dart';
-import 'package:FindHackathon/Views/Screen/Detail/detail_view.dart';
+import 'package:My_Hack/Core/Service/Network/Conversation.dart';
+import 'package:My_Hack/Views/Screen/Detail/detail_view.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';

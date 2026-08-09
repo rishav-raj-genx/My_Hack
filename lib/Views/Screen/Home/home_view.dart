@@ -1,9 +1,9 @@
-import 'package:FindHackathon/Core/Constants/App/color.dart';
-import 'package:FindHackathon/Core/Service/Navigation/navigation_service.dart';
-import 'package:FindHackathon/Views/Screen/HackatonDetail/hackaton_detail_view.dart';
-import 'package:FindHackathon/Views/Screen/Profile/profile.dart';
-import 'package:FindHackathon/Views/Widgets/bottom_panel.dart';
-import 'package:FindHackathon/Views/Widgets/search_text_row.dart';
+import 'package:My_Hack/Core/Constants/App/color.dart';
+import 'package:My_Hack/Core/Service/Navigation/navigation_service.dart';
+import 'package:My_Hack/Views/Screen/HackatonDetail/hackaton_detail_view.dart';
+import 'package:My_Hack/Views/Screen/Profile/profile.dart';
+import 'package:My_Hack/Views/Widgets/bottom_panel.dart';
+import 'package:My_Hack/Views/Widgets/search_text_row.dart';
 import 'package:flutter/material.dart';
 import '../../../Core/Extension/context_extension.dart';
 import '../../../Core/Extension/string_extension.dart';

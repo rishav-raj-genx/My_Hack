@@ -1,5 +1,5 @@
-import 'package:FindHackathon/Views/Screen/Profile/Model/hackathon_model.dart';
-import 'package:FindHackathon/Views/Screen/Profile/profile_view_model.dart';
+import 'package:My_Hack/Views/Screen/Profile/Model/hackathon_model.dart';
+import 'package:My_Hack/Views/Screen/Profile/profile_view_model.dart';
 import 'package:flutter/material.dart';
 import '../../../Core/Extension/context_extension.dart';
 import 'package:flutter_rating_bar/flutter_rating_bar.dart';

@@ -1,4 +1,4 @@
-import 'package:FindHackathon/Core/Utils/custom_linear_grediant.dart';
+import 'package:My_Hack/Core/Utils/custom_linear_grediant.dart';
 import 'package:flutter/material.dart';
 
 import '../../Core/Extension/context_extension.dart';

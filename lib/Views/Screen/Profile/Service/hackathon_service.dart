@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:FindHackathon/Core/Base/base_model.dart';
-import 'package:FindHackathon/Core/Service/Network/Response/Error/error_message.dart';
-import 'package:FindHackathon/Views/Screen/Profile/Model/hackathon_model.dart';
+import 'package:My_Hack/Core/Base/base_model.dart';
+import 'package:My_Hack/Core/Service/Network/Response/Error/error_message.dart';
+import 'package:My_Hack/Views/Screen/Profile/Model/hackathon_model.dart';
 import 'package:http/http.dart' as http;
 
 import 'IHackathon_service.dart';

@@ -1,7 +1,7 @@
-import 'package:FindHackathon/Core/Service/Network/ChatsModel.dart';
-import 'package:FindHackathon/Core/Service/Network/Conversation.dart';
-import 'package:FindHackathon/Views/Screen/Chat/chat_screen.dart';
-import 'package:FindHackathon/Views/Widgets/bottom_navigation_bar.dart';
+import 'package:My_Hack/Core/Service/Network/ChatsModel.dart';
+import 'package:My_Hack/Core/Service/Network/Conversation.dart';
+import 'package:My_Hack/Views/Screen/Chat/chat_screen.dart';
+import 'package:My_Hack/Views/Widgets/bottom_navigation_bar.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/cupertino.dart';

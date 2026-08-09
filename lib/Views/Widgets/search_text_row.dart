@@ -1,4 +1,4 @@
-import 'package:FindHackathon/Core/Constants/App/color.dart';
+import 'package:My_Hack/Core/Constants/App/color.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 

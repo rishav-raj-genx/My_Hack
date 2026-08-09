@@ -1,5 +1,5 @@
-import 'package:FindHackathon/Views/Screen/ForgotPassword/forgot_password_view_model.dart';
-import 'package:FindHackathon/Views/Screen/Register/register_view_model.dart';
+import 'package:My_Hack/Views/Screen/ForgotPassword/forgot_password_view_model.dart';
+import 'package:My_Hack/Views/Screen/Register/register_view_model.dart';
 import 'package:provider/provider.dart';
 import 'package:provider/single_child_widget.dart';
 

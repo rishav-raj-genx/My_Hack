@@ -1,7 +1,7 @@
-import 'package:FindHackathon/Views/Screen/Profile/Model/hackathon_model.dart';
-import 'package:FindHackathon/Views/Screen/Profile/Service/IHackathon_service.dart';
-import 'package:FindHackathon/Views/Screen/Profile/Service/hackathon_service.dart';
-import 'package:FindHackathon/Views/Screen/Profile/profile.dart';
+import 'package:My_Hack/Views/Screen/Profile/Model/hackathon_model.dart';
+import 'package:My_Hack/Views/Screen/Profile/Service/IHackathon_service.dart';
+import 'package:My_Hack/Views/Screen/Profile/Service/hackathon_service.dart';
+import 'package:My_Hack/Views/Screen/Profile/profile.dart';
 import 'package:flutter/material.dart';
 
 abstract class ProfileViewModel extends State<Profile> {

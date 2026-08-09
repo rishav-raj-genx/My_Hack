@@ -1,4 +1,4 @@
-import 'package:FindHackathon/Core/Base/base_model.dart';
+import 'package:My_Hack/Core/Base/base_model.dart';
 
 class HackModel extends BaseModel<HackModel> {
   String description;

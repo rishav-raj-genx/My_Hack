@@ -1,6 +1,6 @@
-import 'package:FindHackathon/Core/Constants/App/app_image.dart';
-import 'package:FindHackathon/Views/Screen/Onboarding/onboarding_view.dart';
-import 'package:FindHackathon/Views/Widgets/bottom_navigation_bar.dart';
+import 'package:My_Hack/Core/Constants/App/app_image.dart';
+import 'package:My_Hack/Views/Screen/Onboarding/onboarding_view.dart';
+import 'package:My_Hack/Views/Widgets/bottom_navigation_bar.dart';
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -75,7 +75,7 @@ class _SplashScreenState extends State<SplashScreen> {
               ),
             ),
             Text(
-              "HACKATHON \nFIND",
+              "MY\nHACK",
               textAlign: TextAlign.center,
               style: context.textTheme.headline3.copyWith(
                 fontWeight: FontWeight.bold,

@@ -1,10 +1,10 @@
-import 'package:FindHackathon/Core/Components/lottie_file.dart';
-import 'package:FindHackathon/Core/Constants/App/app_lottie.dart';
-import 'package:FindHackathon/Core/Model/user_model.dart';
-import 'package:FindHackathon/Views/Screen/Register/register_view_model.dart';
-import 'package:FindHackathon/Views/Widgets/outline_text_field.dart';
-import 'package:FindHackathon/Views/Widgets/oval_appbar.dart';
-import 'package:FindHackathon/Views/Widgets/space_seperator.dart';
+import 'package:My_Hack/Core/Components/lottie_file.dart';
+import 'package:My_Hack/Core/Constants/App/app_lottie.dart';
+import 'package:My_Hack/Core/Model/user_model.dart';
+import 'package:My_Hack/Views/Screen/Register/register_view_model.dart';
+import 'package:My_Hack/Views/Widgets/outline_text_field.dart';
+import 'package:My_Hack/Views/Widgets/oval_appbar.dart';
+import 'package:My_Hack/Views/Widgets/space_seperator.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';

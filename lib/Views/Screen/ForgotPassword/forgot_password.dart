@@ -1,10 +1,10 @@
-import 'package:FindHackathon/Core/Extension/context_extension.dart';
-import 'package:FindHackathon/Views/Screen/ForgotPassword/forgot_password_view_model.dart';
-import 'package:FindHackathon/Views/Screen/Login/login_view.dart';
-import 'package:FindHackathon/Views/Widgets/fat_button.dart';
-import 'package:FindHackathon/Views/Widgets/outline_text_field.dart';
-import 'package:FindHackathon/Views/Widgets/space_seperator.dart';
-import 'package:FindHackathon/Views/Widgets/text_button.dart';
+import 'package:My_Hack/Core/Extension/context_extension.dart';
+import 'package:My_Hack/Views/Screen/ForgotPassword/forgot_password_view_model.dart';
+import 'package:My_Hack/Views/Screen/Login/login_view.dart';
+import 'package:My_Hack/Views/Widgets/fat_button.dart';
+import 'package:My_Hack/Views/Widgets/outline_text_field.dart';
+import 'package:My_Hack/Views/Widgets/space_seperator.dart';
+import 'package:My_Hack/Views/Widgets/text_button.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';

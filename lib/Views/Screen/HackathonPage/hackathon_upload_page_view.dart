@@ -1,4 +1,4 @@
-import 'package:FindHackathon/Views/Screen/HackathonPage/outline_field_oval.dart';
+import 'package:My_Hack/Views/Screen/HackathonPage/outline_field_oval.dart';
 
 import '../../Widgets/bottom_navigation_bar.dart';
 import 'package:flutter/material.dart';

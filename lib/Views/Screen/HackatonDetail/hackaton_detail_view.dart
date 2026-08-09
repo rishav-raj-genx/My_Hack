@@ -1,13 +1,13 @@
 import 'dart:ui' show Radius;
 
-import 'package:FindHackathon/Core/Extension/string_extension.dart';
-import 'package:FindHackathon/Core/Extension/context_extension.dart';
-import 'package:FindHackathon/Views/Screen/HackatonDetail/hackaton_detail_view_model.dart';
-import 'package:FindHackathon/Views/Screen/Profile/Service/hackathon_service.dart';
-import 'package:FindHackathon/Views/User.dart';
-import 'package:FindHackathon/Views/Widgets/bottom_navigation_bar.dart';
-import 'package:FindHackathon/Views/Widgets/fat_button.dart';
-import 'package:FindHackathon/Views/Widgets/star_display.dart';
+import 'package:My_Hack/Core/Extension/string_extension.dart';
+import 'package:My_Hack/Core/Extension/context_extension.dart';
+import 'package:My_Hack/Views/Screen/HackatonDetail/hackaton_detail_view_model.dart';
+import 'package:My_Hack/Views/Screen/Profile/Service/hackathon_service.dart';
+import 'package:My_Hack/Views/User.dart';
+import 'package:My_Hack/Views/Widgets/bottom_navigation_bar.dart';
+import 'package:My_Hack/Views/Widgets/fat_button.dart';
+import 'package:My_Hack/Views/Widgets/star_display.dart';
 import 'package:flutter/material.dart';
 
 class HackatonDetail extends StatefulWidget {

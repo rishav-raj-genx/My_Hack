@@ -1,6 +1,6 @@
 {
-    "name": "FindHackathon",
-    "short_name": "FindHackathon",
+    "name": "My_Hack",
+    "short_name": "My_Hack",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

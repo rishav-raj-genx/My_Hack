@@ -1,5 +1,5 @@
-import 'package:FindHackathon/Core/Constants/App/app_image.dart';
-import 'package:FindHackathon/Views/Screen/Register/register_view.dart';
+import 'package:My_Hack/Core/Constants/App/app_image.dart';
+import 'package:My_Hack/Views/Screen/Register/register_view.dart';
 import 'package:flutter/material.dart';
 
 import '../../../Core/Extension/context_extension.dart';
